@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RBL Transfer - Dashboard</title>
+
+<link rel="stylesheet" href="dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+  <script type="module">
+import { auth } from "./firebase.js";
+import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/12.15.0/firebase-auth.js";
+
+onAuthStateChanged(auth, (user) => {
+
+    if (!user) {
+        // não está logado → volta pro login
+        window.location.href = "login.html";
+    }
+
+});
+</script>
+
+
+
+<div class="container">
+
+   <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+ 
+    <div>
+
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-car"></i>
+            </div>
+
+            <div>
+                <h2>RBL</h2>
+                <span>Gestão de Táxis</span>
+            </div>
+        </div>
+
+        <div class="status-cards">
+
+            <div class="status-card">
+                <h3>4</h3>
+                <span class="green">pagos</span>
+            </div>
+
+            <div class="status-card">
+                <h3>4</h3>
+                <span class="red">em atraso</span>
+            </div>
+
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li onclick="abrirPagina('cadastro.html')">
+                    <i class="fa-regular fa-user"></i>
+                    Cadastro
+                </li>
+
+                    <li onclick="abrirPagina('dashboard.html')">
+                    <i class="fa-solid fa-users"></i>
+                    Motoristas
+                    <span class="badge">8</span>
+                </li>
+
+                <li onclick="abrirPagina('pagos.html')">
+                    <i class="fa-regular fa-circle-check"></i>
+                    Pagos
+                    <span class="badge">4</span>
+                </li>
+
+                <li onclick="abrirPagina('em_atraso.html')">
+                    <i class="fa-regular fa-clock"></i>
+                    Em Atraso
+                    <span class="badge red-badge">4</span>
+                </li>
+
+                <li onclick="abrirPagina('multas.html')">
+                    <i class="fa-solid fa-gavel"></i>
+                    Multas
+                    <span class="badge red-badge">4</span>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </div>
+
+    <div class="user">
+
+        <div class="avatar">
+            AD
+        </div>
+
+        <div>
+            <h4>Administrador</h4>
+            <span>admin@rbl.com.br</span>
+        </div>
+
+    </div>
+
+</aside>
+
+    <!-- CONTEÚDO -->
+
+    <main class="main">
+
+        <header class="topbar">
+
+            <div>
+                <h1>Motoristas</h1>
+                <p>Veja a situação e informação de cada motorista.</p>
+            </div>
+
+        </header>
+
+        <section class="toolbar">
+
+            <div class="search-box">
+
+                <i class="fas fa-search"></i>
+
+                <input
+                    type="text"
+                    placeholder="Buscar por nome, placa ou ID..."
+                >
+
+            </div>
+
+            <span>8 motoristas</span>
+
+        </section>
+
+        <section class="table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>ID</th>
+                        <th>MOTORISTA</th>
+                        <th>PLACA / VEÍCULO</th>
+                        <th>MENSALIDADE</th>
+                        <th>VENCIMENTO</th>
+                        <th>ÚLTIMO PAG.</th>
+                        <th>STATUS</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td class="id">RBL-001</td>
+
+                        <td>
+                            Carlos Eduardo Souza
+                            <small>312.456.789-00</small>
+                        </td>
+
+                        <td>
+                            ABC-1D23
+                            <small>Toyota Corolla 2022</small>
+                        </td>
+
+                        <td>R$ 320,00</td>
+                        <td>Dia 5</td>
+                        <td>05/06/2025</td>
+
+                        <td>
+                            <span class="status pago">
+                                Pago
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="id">RBL-002</td>
+
+                        <td>
+                            Fernanda Lima Ramos
+                            <small>423.567.890-11</small>
+                        </td>
+
+                        <td>
+                            DEF-4E56
+                            <small>HB20 2023</small>
+                        </td>
+
+                        <td>R$ 280,00</td>
+                        <td>Dia 10</td>
+                        <td>10/05/2025</td>
+
+                        <td>
+                            <span class="status atraso">
+                                Em atraso
+                            </span>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+    <script src="script.js"></script>
+
+
+</body>
+</html>

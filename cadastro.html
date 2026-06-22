@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RBL Transfer - Cadastro</title>
+
+<link rel="stylesheet" href="cadastro.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+     <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+ 
+    <div>
+
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-car"></i>
+            </div>
+
+            <div>
+                <h2>RBL</h2>
+                <span>Gestão de Táxis</span>
+            </div>
+        </div>
+
+        <div class="status-cards">
+
+            <div class="status-card">
+                <h3>4</h3>
+                <span class="green">pagos</span>
+            </div>
+
+            <div class="status-card">
+                <h3>4</h3>
+                <span class="red">em atraso</span>
+            </div>
+
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li onclick="abrirPagina('cadastro.html')">
+                    <i class="fa-regular fa-user"></i>
+                    Cadastro
+                </li>
+
+                    <li onclick="abrirPagina('dashboard.html')">
+                    <i class="fa-solid fa-users"></i>
+                    Motoristas
+                    <span class="badge">8</span>
+                </li>
+
+                <li onclick="abrirPagina('pagos.html')">
+                    <i class="fa-regular fa-circle-check"></i>
+                    Pagos
+                    <span class="badge">4</span>
+                </li>
+
+                <li onclick="abrirPagina('em_atraso.html')">
+                    <i class="fa-regular fa-clock"></i>
+                    Em Atraso
+                    <span class="badge red-badge">4</span>
+                </li>
+
+                <li onclick="abrirPagina('multas.html')">
+                    <i class="fa-solid fa-gavel"></i>
+                    Multas
+                    <span class="badge red-badge">4</span>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </div>
+
+
+    <div class="user">
+
+        <div class="avatar">
+            AD
+        </div>
+
+        <div>
+            <h4>Administrador</h4>
+            <span>admin@rbl.com.br</span>
+        </div>
+
+    </div>
+
+    </aside>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="main">
+
+        <div class="page-header">
+
+            <header class="topbar">
+            <h1>Cadastro de Motorista</h1>
+
+            <p>
+                Cadastre um novo motorista e vincule um veículo.
+            </p>
+
+            </header>
+
+        </div>
+
+        <form class="form-container">
+
+            <!-- DADOS PESSOAIS -->
+
+         <h2>Dados Pessoais</h2>
+
+    <div class="form-grid">
+
+        <div class="input-group">
+            <label>Nome Completo</label>
+            <input type="text">
+        </div>
+
+        <div class="input-group">
+            <label>CPF</label>
+            <input type="text">
+        </div>
+
+        <div class="input-group">
+            <label>Telefone</label>
+            <input type="text">
+        </div>
+
+        <div class="input-group">
+            <label>E-mail</label>
+            <input type="email">
+        </div>
+
+    </div>
+
+    <h2>Dados do Veículo</h2>
+
+    <div class="form-grid">
+
+        <div class="input-group">
+            <label>Placa</label>
+            <input type="text">
+        </div>
+
+        <div class="input-group">
+            <label>Modelo</label>
+            <input type="text">
+        </div>
+
+        <div class="input-group">
+            <label>Cor</label>
+            <input type="text">
+        </div>
+
+        <div class="input-group">
+            <label>Ano</label>
+            <input type="number">
+        </div>
+
+    </div>
+
+    <button class="btn-cadastrar">
+        Cadastrar Motorista
+    </button>
+
+</div>
+
+        </form>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RBL Transfer - Em Atraso</title>
+
+<link rel="stylesheet" href="em_atraso.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+     <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+ 
+    <div>
+
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-car"></i>
+            </div>
+
+            <div>
+                <h2>RBL</h2>
+                <span>Gestão de Táxis</span>
+            </div>
+        </div>
+
+        <div class="status-cards">
+
+            <div class="status-card">
+                <h3>4</h3>
+                <span class="green">pagos</span>
+            </div>
+
+            <div class="status-card">
+                <h3>4</h3>
+                <span class="red">em atraso</span>
+            </div>
+
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li onclick="abrirPagina('cadastro.html')">
+                    <i class="fa-regular fa-user"></i>
+                    Cadastro
+                </li>
+
+                    <li onclick="abrirPagina('dashboard.html')">
+                    <i class="fa-solid fa-users"></i>
+                    Motoristas
+                    <span class="badge">8</span>
+                </li>
+
+                <li onclick="abrirPagina('pagos.html')">
+                    <i class="fa-regular fa-circle-check"></i>
+                    Pagos
+                    <span class="badge">4</span>
+                </li>
+
+                <li onclick="abrirPagina('em_atraso.html')">
+                    <i class="fa-regular fa-clock"></i>
+                    Em Atraso
+                    <span class="badge red-badge">4</span>
+                </li>
+
+                <li onclick="abrirPagina('multas.html')">
+                    <i class="fa-solid fa-gavel"></i>
+                    Multas
+                    <span class="badge red-badge">4</span>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </div>
+
+    <div class="user">
+
+        <div class="avatar">
+            AD
+        </div>
+
+        <div>
+            <h4>Administrador</h4>
+            <span>admin@rbl.com.br</span>
+        </div>
+
+    </div>
+
+    </aside>
+
+          <main class="main">
+
+        <header class="topbar">
+            <div>
+                <h1>Em Atraso</h1>
+                <p>Veja quais são os motoristas que estão em atraso.</p>
+            </div>
+        </header>
+
+        <section class="cards">
+
+            <div class="card">
+                <span>MENSALIDADES Á RECEBER</span>
+                <h2>4</h2>
+            </div>
+
+            <div class="card">
+                <span>TOTAL Á SER ARRECADADO (MÊS)</span>
+                <h2>R$ 1.210,00</h2>
+            </div>
+
+            <div class="card">
+                <span>TICKET MÉDIO</span>
+                <h2>R$ 302,50</h2>
+            </div>
+
+        </section>
+
+        <section class="table">
+
+            <div class="table-header">
+                <h3>PAGAMENTOS CONFIRMADOS ESTE MÊS</h3>
+                <span>4 registros</span>
+            </div>
+
+            <div class="row">
+                <div class="left">
+                    <i class="fa-regular fa-circle-check"></i>
+                    <div>
+                        <h4>Carlos Eduardo Souza</h4>
+                        <p>ABC-1D23 • RBL-001</p>
+                    </div>
+                </div>
+
+                <div class="right">
+                    <h4>R$ 320,00</h4>
+                    <span>Pago em 05/06/2025</span>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="left">
+                    <i class="fa-regular fa-circle-check"></i>
+                    <div>
+                        <h4>Roberto Alves Dias</h4>
+                        <p>GHI-7F89 • RBL-003</p>
+                    </div>
+                </div>
+
+                <div class="right">
+                    <h4>R$ 300,00</h4>
+                    <span>Pago em 01/06/2025</span>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="left">
+                    <i class="fa-regular fa-circle-check"></i>
+                    <div>
+                        <h4>Paulo Henrique Mendes</h4>
+                        <p>MNO-5H67 • RBL-005</p>
+                    </div>
+                </div>
+
+                <div class="right">
+                    <h4>R$ 310,00</h4>
+                    <span>Pago em 20/06/2025</span>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</div>
+
+</body>
+</html>

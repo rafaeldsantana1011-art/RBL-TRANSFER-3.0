@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RBL Transfer -  Multas</title>
+
+<link rel="stylesheet" href="multas.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+ 
+    <div>
+
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-car"></i>
+            </div>
+
+            <div>
+                <h2>RBL</h2>
+                <span>Gestão de Táxis</span>
+            </div>
+        </div>
+
+        <div class="status-cards">
+
+            <div class="status-card">
+                <h3>4</h3>
+                <span class="green">pagos</span>
+            </div>
+
+            <div class="status-card">
+                <h3>4</h3>
+                <span class="red">em atraso</span>
+            </div>
+
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li onclick="abrirPagina('cadastro.html')">
+                    <i class="fa-regular fa-user"></i>
+                    Cadastro
+                </li>
+
+                    <li onclick="abrirPagina('dashboard.html')">
+                    <i class="fa-solid fa-users"></i>
+                    Motoristas
+                    <span class="badge">8</span>
+                </li>
+
+                <li onclick="abrirPagina('pagos.html')">
+                    <i class="fa-regular fa-circle-check"></i>
+                    Pagos
+                    <span class="badge">4</span>
+                </li>
+
+                <li onclick="abrirPagina('em_atraso.html')">
+                    <i class="fa-regular fa-clock"></i>
+                    Em Atraso
+                    <span class="badge red-badge">4</span>
+                </li>
+
+                <li onclick="abrirPagina('multas.html')">
+                    <i class="fa-solid fa-gavel"></i>
+                    Multas
+                    <span class="badge red-badge">4</span>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </div>
+
+    <div class="user">
+
+        <div class="avatar">
+            AD
+        </div>
+
+        <div>
+            <h4>Administrador</h4>
+            <span>admin@rbl.com.br</span>
+        </div>
+
+    </div>
+
+</aside>
+
+
+        <!-- CONTEÚDO PRINCIPAL -->
+
+         <main class="main">
+
+        <header class="topbar">
+    <div>
+        <h1>Multas</h1>
+        <p>Motoristas multados neste mês</p>
+    </div>
+</header>
+
+<section class="cards">
+
+    <div class="card">
+        <span>MULTAS DO MÊS</span>
+        <h2>12</h2>
+    </div>
+
+    <div class="card">
+        <span>VALOR TOTAL</span>
+        <h2>R$ 3.250,00</h2>
+    </div>
+
+    <div class="card">
+        <span>MOTORISTAS MULTADOS</span>
+        <h2>7</h2>
+    </div>
+
+</section>
+
+<section class="table-container">
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>MOTORISTA</th>
+                <th>VEÍCULO</th>
+                <th>INFRAÇÃO</th>
+                <th>VALOR</th>
+                <th>DATA</th>
+                <th>STATUS</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td class="id">RBL-001</td>
+
+                <td>
+                    Carlos Eduardo Souza
+                    <small>312.456.789-00</small>
+                </td>
+
+                <td>
+                    ABC-1D23
+                    <small>Toyota Corolla</small>
+                </td>
+
+                <td>Excesso de velocidade</td>
+
+                <td>R$ 293,47</td>
+
+                <td>12/06/2026</td>
+
+                <td>
+                    <span class="status-multa-pendente">
+                        Pendente
+                    </span>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="id">RBL-003</td>
+
+                <td>
+                    Roberto Alves Dias
+                    <small>423.567.890-11</small>
+                </td>
+
+                <td>
+                    GHI-7F89
+                    <small>Chevrolet Onix</small>
+                </td>
+
+                <td>Estacionamento irregular</td>
+
+                <td>R$ 195,23</td>
+
+                <td>15/06/2026</td>
+
+                <td>
+                    <span class="status-multa-paga">
+                        Paga
+                    </span>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="id">RBL-005</td>
+
+                <td>
+                    Paulo Henrique Mendes
+                    <small>987.654.321-00</small>
+                </td>
+
+                <td>
+                    MNO-5H67
+                    <small>HB20</small>
+                </td>
+
+                <td>Avanço de sinal</td>
+
+                <td>R$ 130,16</td>
+
+                <td>18/06/2026</td>
+
+                <td>
+                    <span class="status-multa-pendente">
+                        Pendente
+                    </span>
+                </td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+</main> 
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>

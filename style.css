@@ -1,0 +1,207 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    min-height:100vh;
+}
+
+.container{
+    display:flex;
+    min-height:100vh;
+}
+
+/* LADO ESQUERDO */
+
+.left-panel{
+    flex:1;
+
+    background:
+    linear-gradient(
+        135deg,
+        #0f0f0f,
+        #1a1a1a,
+        #450a0a
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:60px;
+}
+
+.content{
+    max-width:500px;
+}
+
+.content h1{
+    color:white;
+
+    font-size:clamp(2.5rem,5vw,5rem);
+
+    margin-bottom:20px;
+}
+
+.content p{
+    color:#d1d5db;
+
+    font-size:clamp(1rem,2vw,1.5rem);
+
+    line-height:1.6;
+}
+
+/* LADO DIREITO */
+
+.right-panel{
+    width:35%;
+    min-width:380px;
+
+    background:#181818;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:30px;
+}
+
+.login-box{
+    width:100%;
+    max-width:400px;
+
+    animation:fadeIn .8s ease;
+}
+
+.login-box h2{
+    color:white;
+
+    font-size:2rem;
+
+    margin-bottom:10px;
+}
+
+.subtitulo{
+    color:#9ca3af;
+
+    margin-bottom:30px;
+}
+
+input{
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#262626;
+
+    color:white;
+
+    font-size:16px;
+}
+
+input:focus{
+    outline:none;
+
+    border:1px solid #dc2626;
+
+    box-shadow:0 0 12px rgba(220,38,38,.3);
+}
+
+.senha-box{
+    position:relative;
+}
+
+#toggleSenha{
+    position:absolute;
+
+    right:15px;
+    top:15px;
+
+    cursor:pointer;
+
+    user-select:none;
+}
+
+button{
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#dc2626;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+button:hover{
+    background:#ef4444;
+
+    transform:translateY(-2px);
+}
+
+#mensagem{
+    text-align:center;
+
+    margin-top:20px;
+
+    font-weight:bold;
+}
+
+/* RESPONSIVIDADE */
+
+@media(max-width:768px){
+
+    .container{
+        flex-direction:column;
+    }
+
+    .left-panel{
+        display:none;
+    }
+
+    .right-panel{
+        width:100%;
+        min-width:unset;
+        min-height:100vh;
+    }
+
+    .login-box{
+        width:90%;
+        margin:auto;
+    }
+}
+
+/* ANIMAÇÃO */
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(-20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
